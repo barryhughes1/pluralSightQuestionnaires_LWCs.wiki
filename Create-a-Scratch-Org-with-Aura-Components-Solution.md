@@ -1,0 +1,1 @@
+DEVHUB=(dev hub alias) SCRATCHORGNAME=(name of scratch org) npm run build
